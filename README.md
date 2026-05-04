@@ -1,3 +1,5 @@
+<img width="1920" height="1080" alt="Screenshot (192)" src="https://github.com/user-attachments/assets/9a684206-0fe7-45e0-9513-7e9186eab6d0" />
+<img width="1920" height="1080" alt="Screenshot (190)" src="https://github.com/user-attachments/assets/6115fd85-5ad7-4c22-b654-d05342385a62" />
 # Cursor Landing Page — HTML/CSS Recreation
 
 A pixel-faithful desktop-only recreation of the [Cursor](https://cursor.com/) developer tool landing page, built with pure HTML and CSS.
@@ -49,7 +51,11 @@ Source: Brand colors verified at [brandfetch.com/cursor.com](https://brandfetch.
 - ✅ Pure HTML & CSS only
 - ✅ No JavaScript
 - ✅ No TailwindCSS
-- ✅ No animations or transitions beyond simple hover states
+- ✅ No animations or tra<img width="1920" height="1080" alt="Screenshot (196)" src="https://github.com/user-attachments/assets/e064fff6-298c-4b06-9c08-f89f496602e3" />
+<img width="1920" height="1080" alt="Screenshot (195)" src="https://github.com/user-attachments/assets/2dd166ad-8173-4659-b197-732f725da95b" />
+<img width="1920" height="1080" alt="Screenshot (194)" src="https://github.com/user-attachments/assets/a8cbac86-2a94-4121-827d-66d3e51083e7" />
+<img width="1920" height="1080" alt="Screenshot (193)" src="https://github.com/user-attachments/assets/e5805b49-28c4-4aeb-821b-de43bc7f6acc" />
+nsitions beyond simple hover states
 - ✅ Desktop-only layout (no responsive breakpoints)
 - ✅ Semantic HTML5 elements 
 - ✅ SVG icons inline (no external icon libraries)
