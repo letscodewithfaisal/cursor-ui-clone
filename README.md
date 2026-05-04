@@ -4,19 +4,19 @@ A pixel-faithful desktop-only recreation of the [Cursor](https://cursor.com/) de
 
 ## Sections Recreated
 
-| # | Section | Status |
-|---|---------|--------|
-| 1 | **Top Navigation Bar** — Logo, nav links, Download CTA, dark bg | ✅ |
-| 2 | **Hero Section** — Headline, description, CTA buttons, editor mockup | ✅ |
-| 3 | **Trusted By / Logos** — Row of company name logos | ✅ |
-| 4 | **Feature Sections (3 blocks)** — Tab, Agent, ⌘K with two-column layouts alternating | ✅ |
-| 5 | **Feature Cards Grid** — 6-card grid with icons | ✅ |
-| 6 | **Testimonials** — 4 quote cards with author names and roles | ✅ |
-| 7 | **Use Cases / Stories** — 3 cards with icon, label, short text | ✅ |
-| 8 | **Changelog / Updates** — 5 dated update entries | ✅ |
-| 9 | **Team / About** — Logo image + description + CTA buttons | ✅ |
-| 10 | **Final CTA** — Big heading + single download button | ✅ |
-| 11 | **Footer** — Brand, 4-column links, social icons, copyright | ✅ |
+| # | Section | Status 
+
+**Top Navigation Bar** — Logo, nav links, Download CTA, dark bg | ✅ |
+**Hero Section** — Headline, description, CTA buttons, editor mockup | ✅ |
+**Trusted By / Logos** — Row of company name logos | ✅ |
+**Feature Sections (3 blocks)** — Tab, Agent, ⌘K with two-column layouts alternating | ✅ |
+**Feature Cards Grid** — 6-card grid with icons | ✅ |
+**Testimonials** — 4 quote cards with author names and roles | ✅ |
+**Use Cases / Stories** — 3 cards with icon, label, short text | ✅ |
+**Changelog / Updates** — 5 dated update entries | ✅ |
+**Team / About** — Logo image + description + CTA buttons | ✅ |
+**Final CTA** — Big heading + single download button | ✅ |
+**Footer** — Brand, 4-column links, social icons, copyright | ✅ |
 
 ## Fonts Used
 
@@ -27,21 +27,20 @@ Fallbacks: `-apple-system, BlinkMacSystemFont, sans-serif` / `Fira Code, monospa
 
 ## Colors Used
 
-| Role | Hex | Name |
-|------|-----|------|
-| Primary accent | `#F54E00` | International Orange (brand color) |
-| Background | `#0a0a0a` | Near-black |
-| Surface 1 | `#111111` | Dark surface |
-| Surface 2 | `#1a1a1a` | Dark card |
-| Surface 3 | `#26251E` | Rangitoto (brand color) |
-| Text | `#e5e5e5` | Primary text |
-| Muted text | `#888888` | Secondary text |
-| Code bg | `#141414` | Editor background |
-| Syntax: keywords | `#ff7b72` | Red |
-| Syntax: functions | `#d2a8ff` | Purple |
-| Syntax: strings | `#a5d6ff` | Light blue |
-| Syntax: numbers | `#79c0ff` | Blue |
-| Syntax: types | `#ffa657` | Orange |
+ Role | Hex | Name |
+ Primary accent | `#F54E00` | International Orange (brand color) |
+ Background | `#0a0a0a` | Near-black |
+ Surface 1 | `#111111` | Dark surface |
+ Surface 2 | `#1a1a1a` | Dark card |
+ Surface 3 | `#26251E` | Rangitoto (brand color) |
+ Text | `#e5e5e5` | Primary text |
+ Muted text | `#888888` | Secondary text |
+ Code bg | `#141414` | Editor background |
+ Syntax: keywords | `#ff7b72` | Red |
+ Syntax: functions | `#d2a8ff` | Purple |
+ Syntax: strings | `#a5d6ff` | Light blue |
+ Syntax: numbers | `#79c0ff` | Blue |
+ Syntax: types | `#ffa657` | Orange |
 
 Source: Brand colors verified at [brandfetch.com/cursor.com](https://brandfetch.com/cursor.com)
 
@@ -52,7 +51,7 @@ Source: Brand colors verified at [brandfetch.com/cursor.com](https://brandfetch.
 - ✅ No TailwindCSS
 - ✅ No animations or transitions beyond simple hover states
 - ✅ Desktop-only layout (no responsive breakpoints)
-- ✅ Semantic HTML5 elements (`<nav>`, `<section>`, `<footer>`, `<article>`)
+- ✅ Semantic HTML5 elements 
 - ✅ SVG icons inline (no external icon libraries)
 - ✅ Editor mockup built entirely in HTML/CSS
 
